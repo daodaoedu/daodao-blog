@@ -5,7 +5,7 @@ slug: "ai-coaching-human-presence"
 title: "Let AI Handle the Prep So Humans Can Bring Presence"
 description: "How coaches, mentors, and facilitators can use AI for structured preparation, routine practice, and ethical learning design while protecting the human relationship that drives real behavior change."
 author_id: "daodao-team"
-published_at: "2026-12-08"
+published_at: "2026-12-15"
 topic: "learning-facilitation"
 tags:
   - "AI Collaboration"

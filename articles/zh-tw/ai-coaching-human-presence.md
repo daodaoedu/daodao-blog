@@ -5,7 +5,7 @@ slug: "ai-coaching-human-presence"
 title: "讓 AI 處理準備工作，把臨在感留給對話：教練與引導者的協作分工"
 description: "探討教練、導師與引導者如何在日常練習、會前準備與學習設計中善用 AI，同時守住促成真實行為改變的人際關係與對話臨在感。"
 author_id: "daodao-team"
-published_at: "2026-12-08"
+published_at: "2026-12-15"
 topic: "learning-facilitation"
 tags:
   - "AI 協作"
