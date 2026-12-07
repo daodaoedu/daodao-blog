@@ -21,13 +21,13 @@ sources:
 
 Many coaching engagements follow a familiar template: one 60-minute session a month, three action items at the close, and a check-in thirty days later. For some people, that rhythm provides steady structure. For others, it becomes a predictable cycle of frustration. The issue is rarely a lack of effort; it is a linear, one-size-fits-all cadence designed without considering how different brains experience time, energy, and momentum.
 
-In a conversation with the Association for Talent Development (ATD), *Coaching Everyone* author Jenn Labin notes that many neurodivergent thinkers operate on a "Now / Not Now" timeline rather than a smooth calendar gradient. When a coach breaks growth into 30-day intervals, momentum often drops right after the session ends, leaving the coachee disconnected from the goal until last-minute urgency kicks in the night before the next call.
+In a conversation with [the Association for Talent Development (ATD)](https://www.td.org/content/atd-blog/inclusive-coaching-for-every-brain-a-conversation-with-coaching-everyone-author-jenn-labin), *Coaching Everyone* author Jenn Labin notes that many neurodivergent thinkers operate on a "Now / Not Now" timeline rather than a smooth calendar gradient. When a coach breaks growth into 30-day intervals, momentum often drops right after the session ends, leaving the coachee disconnected from the goal until last-minute urgency kicks in the night before the next call.
 
 Designing coaching rhythms that work for neurodivergent minds does not just support a specific group. It creates clearer, more humane structures for every learner navigating complex work.
 
 ## Why Effective Coaching Pairs High Trust With High Flexibility
 
-The evidence for structured coaching is well established. A meta-analysis of 39 randomized controlled trials (covering 2,528 participants) cited by EDU Effective found that leadership coaching significantly improves self-efficacy, goal attainment, and resilience. Separate research from DDI shows that employees with effective manager-coaches are nine times more likely to trust their manager.
+The evidence for structured coaching is well established. A meta-analysis of 39 randomized controlled trials (covering 2,528 participants) cited by [EDU Effective](https://www.edueffective.com/blog/leadership-coaching-what-it-is-why-it-works-managers-2026) found that leadership coaching significantly improves self-efficacy, goal attainment, and resilience. Separate research from DDI shows that employees with effective manager-coaches are nine times more likely to trust their manager.
 
 Yet those outcomes depend on psychological safety and clear, observable goals rather than rigid scheduling rules. When a coachee has to spend mental energy masking executive function fatigue or forcing themselves into tracking tools that fight their natural workflow, coaching shifts from a source of support into another obligation. Worse, many learners interpret friction with a fixed monthly cadence as a personal lack of discipline rather than a mismatch in structure.
 
