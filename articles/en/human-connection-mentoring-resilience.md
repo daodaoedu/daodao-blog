@@ -22,13 +22,13 @@ sources:
 
 When designing mentoring programs, peer learning circles, or coaching workshops, practitioners often pour most of their energy into curriculum frameworks and toolkits while underestimating how directly human connection drives learning momentum and resilience.
 
-A review by psychologist Ilene Berns-Zare synthesizes evidence from a 194-country World Health Organization scoping study, the Harvard Study of Adult Development, and commuter field experiments showing that social connection rivals sleep, movement, and nutrition as a foundation for health. Crucially, the protective effect does not come solely from deep lifelong bonds. Brief, genuine interactions with acquaintances or strangers also lift positive emotion, belonging, and everyday resilience.
+[A review by psychologist Ilene Berns-Zare](https://www.psychologytoday.com/us/blog/flourish-and-thrive/202610/new-insights-on-how-social-connections-can-strengthen-health) synthesizes evidence from a 194-country World Health Organization scoping study, the Harvard Study of Adult Development, and commuter field experiments showing that social connection rivals sleep, movement, and nutrition as a foundation for health. Crucially, the protective effect does not come solely from deep lifelong bonds. Brief, genuine interactions with acquaintances or strangers also lift positive emotion, belonging, and everyday resilience.
 
 For mentors, coaches, and facilitators, this points to a practical design shift: effective support does not require turning every touchpoint into an intense, hour-long deep dive. Weaving both deep mentoring conversations and lightweight peer connections into a program gives learners far steadier ground when challenges hit.
 
 ## Why Peer Context Amplifies a Growth Mindset
 
-Individual beliefs matter, yet whether those beliefs translate into action depends heavily on the surrounding peer culture. An analysis of PISA 2018 data covering more than 606,000 students found that socioeconomically disadvantaged students with a growth mindset were significantly more likely to demonstrate academic resilience, and that effect grew even stronger when their peers shared a growth mindset.
+Individual beliefs matter, yet whether those beliefs translate into action depends heavily on the surrounding peer culture. [An analysis of PISA 2018 data](https://www.psypost.org/disadvantaged-students-with-a-growth-mindset-are-more-likely-to-beat-the-odds-especially-when-their-peers-share-it/) covering more than 606,000 students found that socioeconomically disadvantaged students with a growth mindset were significantly more likely to demonstrate academic resilience, and that effect grew even stronger when their peers shared a growth mindset.
 
 While cross-sectional survey data captures association rather than direct causation, the practical takeaway for learning communities is clear. When someone practices a new leadership habit or navigates a career transition in isolation, early setbacks easily feel like personal inadequacy. When they are surrounded by peers who treat friction as normal data, the group itself becomes a buffer of psychological safety.
 
@@ -36,7 +36,7 @@ For facilitators and program leads, supporting a learner means looking beyond on
 
 ## Shifting From One-Off Evaluation to Formative Observation
 
-Alongside horizontal peer ties, the coaching profession itself is moving toward longitudinal, relationship-centered development. The International Coaching Federation (ICF) recently introduced its Mentor Coach Specialization (MCS) to standardize multi-session observation, feedback, and formative evaluation. Starting January 1, 2027, all ICF credential applicants must work with an MCS-designated mentor coach, and by April 1, 2027, skills validation across multiple sessions with a specialized mentor coach will replace the performance evaluation recordings and transcripts required of ACC and PCC Portfolio applicants.
+Alongside horizontal peer ties, the coaching profession itself is moving toward longitudinal, relationship-centered development. The [International Coaching Federation (ICF)](https://coachingfederation.org/blog/introducing-the-mentor-coach-specialization/) recently introduced its Mentor Coach Specialization (MCS) to standardize multi-session observation, feedback, and formative evaluation. Starting January 1, 2027, all ICF credential applicants must work with an MCS-designated mentor coach, and by April 1, 2027, skills validation across multiple sessions with a specialized mentor coach will replace the performance evaluation recordings and transcripts required of ACC and PCC Portfolio applicants.
 
 That shift aligns closely with how adults actually build mastery. A single snapshot rarely reflects a practitioner's full capability. Ongoing observation across multiple sessions creates a trusted space to spot recurring patterns, test adjustments, and build confidence over time.
 
